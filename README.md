@@ -12,6 +12,6 @@ This build is not signed with an Apple developer certificate. After dragging BLO
 
 ## Notes
 
-BLOCKOUT is an independent tool and is not affiliated with or endorsed by Microsoft. Azure, Microsoft Entra and Microsoft Fabric, and their icons, are the property of Microsoft. The current download uses its own symbols instead of the Microsoft icons.
+BLOCKOUT is an independent tool and is not affiliated with or endorsed by Microsoft. Azure, Microsoft Entra and Microsoft Fabric icons are the property of Microsoft and are included for use in architecture diagrams under Microsoft's icon terms.
 
 This repository holds the landing page and the releases only.
